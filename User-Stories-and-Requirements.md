@@ -37,8 +37,8 @@ User Stories
 - [ ] **As an author, I want to know if I have friend requests.**
 - [ ] As an author I should be able to browse the public posts of everyone
 - [ ] As an author I should be able to browse the posts of others depending on my status
-- [ ] As a server admin, I want to be able to add nodes to share with
-- [ ] As a server admin, I want to be able to remove nodes and stop sharing with them.
+- [x] As a server admin, I want to be able to add nodes to share with
+- [x] As a server admin, I want to be able to remove nodes and stop sharing with them.
 - [ ] As a server admin, I can limit nodes connecting to me via authentication.
 - [ ] As a server admin, node to node connections can be authenticated with HTTP Basic Auth
 - [ ] As a server admin, I can disable the node to node interfaces for connections that are not authenticated!
