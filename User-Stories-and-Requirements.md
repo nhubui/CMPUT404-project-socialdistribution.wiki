@@ -33,7 +33,7 @@ User Stories
 - [x] **As an author, other authors cannot modify my data**
 - [ ] As an author, I want to comment on posts that I can access
 - [ ] **As an author, my server will know about my friends**
-- [ ] As an author, When I befriend someone it follows them, only when the other authors befriends me do - [ ] I count as a real friend.
+- [ ] As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend.
 - [ ] **As an author, I want to know if I have friend requests.**
 - [ ] As an author I should be able to browse the public posts of everyone
 - [ ] As an author I should be able to browse the posts of others depending on my status
