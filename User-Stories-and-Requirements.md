@@ -30,7 +30,7 @@ User Stories
 - [x] **As a server admin, I want to be able allow users to sign up but require my OK to finally be on my server**
 - [ ] As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.
 - [ ] As a server admin, I want a restful interface for most operations
-- [ ] **As an author, other authors cannot modify my data**
+- [x] **As an author, other authors cannot modify my data**
 - [ ] As an author, I want to comment on posts that I can access
 - [ ] **As an author, my server will know about my friends**
 - [ ] As an author, When I befriend someone it follows them, only when the other authors befriends me do - [ ] I count as a real friend.
