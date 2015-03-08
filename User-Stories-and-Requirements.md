@@ -17,7 +17,7 @@ User Stories
 - [x] **As a server admin, I want to host multiple authors on my server**
 - [ ] As a server admin, I want to share or not share posts with users on other servers.
 - [ ] As a server admin, I want to share or not share images with users on other servers.
-- [ ] **As an author, I want to pull in my github activity to my “stream”**
+- [x] **As an author, I want to pull in my github activity to my “stream”**
 - [x] **As an author, I want to post posts to my “stream”**
 - [ ] As an author, I want to delete my own posts.
 - [ ] **As an author, I want to befriend local authors**
