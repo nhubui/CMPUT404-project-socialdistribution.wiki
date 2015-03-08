@@ -2,7 +2,7 @@ User Stories
 ============
 **Bold implies part one.**
 
-- [ ] **As an author I want to make posts.**
+- [x] **As an author I want to make posts.**
 - [ ] **As an author, posts I create can link to images.**
 - [ ] **As a server admin, images can be hosted on my server.**
 - [ ] **As an author, posts I create be private to me**
@@ -11,14 +11,14 @@ User Stories
 - [ ] **As an author, posts I create be private to friends of friends**
 - [ ] **As an author, posts I create be private to only friends on my host**
 - [ ] **As an author, posts I create can be public**
-- [ ] **As an author, posts I make can be in simple plain text**
+- [x] **As an author, posts I make can be in simple plain text**
 - [ ] **As an author, posts I make can be in markdown (commonMark is good)**
 - [x] **As an author, I want a consistent identity per server**
 - [x] **As a server admin, I want to host multiple authors on my server**
 - [ ] As a server admin, I want to share or not share posts with users on other servers.
 - [ ] As a server admin, I want to share or not share images with users on other servers.
 - [ ] **As an author, I want to pull in my github activity to my “stream”**
-- [ ] **As an author, I want to post posts to my “stream”**
+- [x] **As an author, I want to post posts to my “stream”**
 - [ ] As an author, I want to delete my own posts.
 - [ ] **As an author, I want to befriend local authors**
 - [ ] As an author, I want to befriend remote authors
