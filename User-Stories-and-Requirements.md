@@ -46,15 +46,15 @@ User Stories
 Requirements
 ============
 
-- [ ] Implement the webservice as described in the user stories
+- [x] Implement the webservice as described in the user stories
 - [x] Provide a webservice interface that is restful
-- [ ] Provide a web UI interface that is usable
+- [x] Provide a web UI interface that is usable
 - [ ] Prove your project by connecting with at least 2 other groups.
 - [ ] Make a video demo of your blog (desktop-recorder is ok)
 - [ ] Make a presentation about your blog
 - [x] Follow the guidelines in the example-article.json for the URLs and services
-- [ ] friend querying via POSTs to http://service/friends/userid
-- [ ] friend2friend querying via GETs to http://service/friends/userid1/userid2
+- [x] friend querying via POSTs to http://service/friends/userid
+- [x] friend2friend querying via GETs to http://service/friends/userid1/userid2
 - [x] implement author profiles via http://service/author/userid
 - [ ] Enforce some authentication
 Consider HTTP Basic Auth
@@ -63,7 +63,7 @@ Consider HTTP Basic Auth
     - [ ] a POST should get the post
     - [ ] a GET should get the post
 - [ ] FOAF verification involves the 3 hosts of the 3 friends A->B->C assuming A B C reside on different hosts.
-- [ ] Allow users to accept or reject friend requests
+- [x] Allow users to accept or reject friend requests
 - [ ] friend requests can be made by POSTing a friend request to http://service/friendrequest
 - [x] http://service/author/posts (posts that are visible to the currently authenticated user)
 - [ ] http://service/author/{AUTHOR_ID}/posts (all posts made by {AUTHOR_ID} visible to the currently authenticated user)
