@@ -9,6 +9,6 @@ UI Mockups
 
 ![Profile](https://github.com/nhubui/CMPUT404-project-socialdistribution/blob/master/docs/mockups/profile.png)
 
-![https://github.com/nhubui/CMPUT404-project-socialdistribution/blob/master/docs/mockups/friends.png](Friends)
+![Friends][https://github.com/nhubui/CMPUT404-project-socialdistribution/blob/master/docs/mockups/friends.png]
 
 ![Search](https://github.com/nhubui/CMPUT404-project-socialdistribution/blob/master/docs/mockups/search.png)
