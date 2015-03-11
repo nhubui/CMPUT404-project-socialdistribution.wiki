@@ -5,9 +5,9 @@ User Stories
 - [x] **As an author I want to make posts.**
 - [x] **As an author, posts I create can link to images.**
 - [x] **As a server admin, images can be hosted on my server.**
-- [ ] **As an author, posts I create be private to me**
-- [ ] **As an author, posts I create be private to another author**
-- [ ] **As an author, posts I create be private to my friends**
+- [x] **As an author, posts I create be private to me**
+- [x] **As an author, posts I create be private to another author**
+- [x] **As an author, posts I create be private to my friends**
 - [ ] **As an author, posts I create be private to friends of friends**
 - [ ] **As an author, posts I create be private to only friends on my host**
 - [x] **As an author, posts I create can be public**
