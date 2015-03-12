@@ -5,4 +5,4 @@ Social Distribution Wiki
 
 [UI Mockups](https://github.com/nhubui/CMPUT404-project-socialdistribution/wiki/UI-Mockups)
 
-[UI Test Cases](https://github.com/nhubui/CMPUT404-project-socialdistribution/wiki/Test-Case)
+[Test Cases](https://github.com/nhubui/CMPUT404-project-socialdistribution/wiki/Test-Case)
