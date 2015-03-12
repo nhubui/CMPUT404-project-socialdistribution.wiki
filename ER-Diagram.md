@@ -1,0 +1,1 @@
+![](https://github.com/nhubui/CMPUT404-project-socialdistribution/blob/master/docs/erDiagrams/SystemStructure.png)
