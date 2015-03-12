@@ -1,3 +1,5 @@
-[Author Test](CMPUT404-project-socialdistribution/socialdistribution/author/tests.py)<br/>
-[Post Test](CMPUT404-project-socialdistribution/socialdistribution/post/tests.py)<br/>
-[Image Test](CMPUT404-project-socialdistribution/socialdistribution/images/tests.py)<br/>
+[Author Test](https://github.com/nhubui/CMPUT404-project-socialdistribution/blob/master/socialdistribution/author/tests.py)<br/>
+
+[Post Test](https://github.com/nhubui/CMPUT404-project-socialdistribution/blob/master/socialdistribution/post/tests.py)<br/>
+
+[Image Test](https://github.com/nhubui/CMPUT404-project-socialdistribution/blob/master/socialdistribution/images/tests.py)<br/>
