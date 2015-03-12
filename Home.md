@@ -6,3 +6,5 @@ Social Distribution Wiki
 [UI Mockups](https://github.com/nhubui/CMPUT404-project-socialdistribution/wiki/UI-Mockups)
 
 [UI Test Cases]
+
+[Database Design](https://github.com/nhubui/CMPUT404-project-socialdistribution/wiki/ER-Diagram)
