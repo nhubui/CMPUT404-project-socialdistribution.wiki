@@ -8,11 +8,11 @@ User Stories
 - [x] **As an author, posts I create be private to me**
 - [x] **As an author, posts I create be private to another author**
 - [x] **As an author, posts I create be private to my friends**
-- [ ] **As an author, posts I create be private to friends of friends**
+- [x] **As an author, posts I create be private to friends of friends**
 - [ ] **As an author, posts I create be private to only friends on my host**
 - [x] **As an author, posts I create can be public**
 - [x] **As an author, posts I make can be in simple plain text**
-- [ ] **As an author, posts I make can be in markdown (commonMark is good)**
+- [x] **As an author, posts I make can be in markdown (commonMark is good)**
 - [x] **As an author, I want a consistent identity per server**
 - [x] **As a server admin, I want to host multiple authors on my server**
 - [ ] As a server admin, I want to share or not share posts with users on other servers.
@@ -28,14 +28,14 @@ User Stories
 - [x] As an author, I want to be able to use my web-browser to manage/author my posts
 - [x] **As a server admin, I want to be able add, modify, and remove authors.**
 - [x] **As a server admin, I want to be able allow users to sign up but require my OK to finally be on my server**
-- [ ] As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.
+- [x] As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.
 - [x] As a server admin, I want a restful interface for most operations
 - [x] **As an author, other authors cannot modify my data**
-- [ ] As an author, I want to comment on posts that I can access
+- [x] As an author, I want to comment on posts that I can access
 - [x] **As an author, my server will know about my friends**
 - [ ] As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend.
 - [x] **As an author, I want to know if I have friend requests.**
-- [ ] As an author I should be able to browse the public posts of everyone
+- [x] As an author I should be able to browse the public posts of everyone
 - [ ] As an author I should be able to browse the posts of others depending on my status
 - [x] As a server admin, I want to be able to add nodes to share with
 - [x] As a server admin, I want to be able to remove nodes and stop sharing with them.
