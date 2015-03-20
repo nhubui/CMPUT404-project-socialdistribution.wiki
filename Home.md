@@ -9,4 +9,4 @@ Social Distribution Wiki
 
 [Test Cases](https://github.com/nhubui/CMPUT404-project-socialdistribution/wiki/Test-Case)
 
-[API Document](https://github.com/nhubui/CMPUT404-project-socialdistribution/blob/master/API%20Document.odt)
+[API Document](https://github.com/nhubui/CMPUT404-project-socialdistribution/wiki/API-Documentation)
