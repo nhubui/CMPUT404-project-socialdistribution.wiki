@@ -1,6 +1,6 @@
 <b>API DOCUMENTATION</b>
 <br/>
-The SocialDistribution API allows for developers looking to get access to posts, make friend requests, <br/>and check statuses of friendships from the SocialDistribution network.
+The SocialDistribution API allows for developers looking to get access to posts, make friend requests, and check statuses of friendships from the SocialDistribution network.
 <br/><p>
 The following are URIs that can be used:<br/>
 <i>Note: Not officially deployed yet. Hence, “Service” will be modified later</i>
