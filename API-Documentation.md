@@ -13,7 +13,7 @@ The following are URIs that can be used:<br/>
 6 http://service/api/friends/{AUTHOR_ID}<br/>
 7 http://service/api/friends/{FRIEND_ID}/{FRIEND_ID}<br/>
 <br/></p><p>
-##1.http://service/api/posts/<br/>
+##1.http://service/api/posts<br/>
 Method: Get all posts marked as public on the server<br/>
 Example:<br/>
 Request:<br/>
@@ -139,7 +139,7 @@ Response:<br/>
     }
 
 </p><p>
-##3.http://service/api/author/posts/<br/>
+##3.http://service/api/author/posts<br/>
 Method: Get all posts that are visible to the currently authenticated user<br/>
 Example:<br/>
 Request:
@@ -353,7 +353,7 @@ Response:
     }
 
 </p><p>
-##7. http://service/api/friends/{AUTHOR_ID}/{Author_ID}/<br/>
+##7. http://service/api/friends/{AUTHOR_ID}/{Author_ID}<br/>
 Method: Responds if the authors are friends or not<br/>
 Endpoint: api/author/friends/{AUTHOR_ID}/{AUTHOR_ID}<br/>
 Example:<br/>
