@@ -2,6 +2,8 @@
 <br/>
 The SocialDistribution API allows for developers looking to get access to posts, make friend requests, and check statuses of friendships from the SocialDistribution network.
 <br/><p>
+If you wish to use this API, please email nbui@ualberta.ca(or any of the other group members) for the http authentication password. 
+<br/><br/>
 The following are URIs that can be used:<br/>
 <i>Note: Not officially deployed yet. Hence, “Service” will be modified later</i>
 <br/>
