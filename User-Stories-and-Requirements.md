@@ -53,8 +53,8 @@ Requirements
 - [ ] Make a video demo of your blog (desktop-recorder is ok)
 - [ ] Make a presentation about your blog
 - [x] Follow the guidelines in the example-article.json for the URLs and services
-- [x] friend querying via POSTs to http://service/friends/userid
-- [x] friend2friend querying via GETs to http://service/friends/userid1/userid2
+- [ ] friend querying via POSTs to http://service/friends/userid
+- [ ] friend2friend querying via GETs to http://service/friends/userid1/userid2
 - [x] implement author profiles via http://service/author/userid
 - [x] Enforce some authentication
 Consider HTTP Basic Auth
