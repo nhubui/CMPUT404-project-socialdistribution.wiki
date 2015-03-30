@@ -9,21 +9,21 @@ User Stories
 - [x] **As an author, posts I create be private to another author**
 - [x] **As an author, posts I create be private to my friends**
 - [x] **As an author, posts I create be private to friends of friends**
-- [ ] **As an author, posts I create be private to only friends on my host**
+- [x] **As an author, posts I create be private to only friends on my host**
 - [x] **As an author, posts I create can be public**
 - [x] **As an author, posts I make can be in simple plain text**
 - [x] **As an author, posts I make can be in markdown (commonMark is good)**
 - [x] **As an author, I want a consistent identity per server**
 - [x] **As a server admin, I want to host multiple authors on my server**
-- [ ] As a server admin, I want to share or not share posts with users on other servers.
+- [x] As a server admin, I want to share or not share posts with users on other servers.
 - [ ] As a server admin, I want to share or not share images with users on other servers.
 - [x] **As an author, I want to pull in my github activity to my “stream”**
 - [x] **As an author, I want to post posts to my “stream”**
 - [x] As an author, I want to delete my own posts.
 - [x] **As an author, I want to befriend local authors**
-- [ ] As an author, I want to befriend remote authors
+- [x-1 serv] As an author, I want to befriend remote authors
 - [x] As an author, I want to feel safe about sharing images and posts with my friends – images should not publicly accessible without authentication.
-- [ ] As an author, I want un-befriend local and remote authors
+- [x] As an author, I want un-befriend local and remote authors
 - [x] **As an author, I want to be able to use my web-browser to manage my profile**
 - [x] As an author, I want to be able to use my web-browser to manage/author my posts
 - [x] **As a server admin, I want to be able add, modify, and remove authors.**
@@ -39,9 +39,9 @@ User Stories
 - [ ] As an author I should be able to browse the posts of others depending on my status
 - [x] As a server admin, I want to be able to add nodes to share with
 - [x] As a server admin, I want to be able to remove nodes and stop sharing with them.
-- [ ] As a server admin, I can limit nodes connecting to me via authentication.
-- [ ] As a server admin, node to node connections can be authenticated with HTTP Basic Auth
-- [ ] As a server admin, I can disable the node to node interfaces for connections that are not authenticated!
+- [x] As a server admin, I can limit nodes connecting to me via authentication.
+- [x] As a server admin, node to node connections can be authenticated with HTTP Basic Auth
+- [x] As a server admin, I can disable the node to node interfaces for connections that are not authenticated!
 
 Requirements
 ============
@@ -56,14 +56,14 @@ Requirements
 - [x] friend querying via POSTs to http://service/friends/userid
 - [x] friend2friend querying via GETs to http://service/friends/userid1/userid2
 - [x] implement author profiles via http://service/author/userid
-- [ ] Enforce some authentication
+- [x] Enforce some authentication
 Consider HTTP Basic Auth
-- [ ] implement a restful API for http://service/post/postid
-    - [ ] a PUT should insert/update a post
-    - [ ] a POST should get the post
-    - [ ] a GET should get the post
+- [x] implement a restful API for http://service/post/postid
+    - [x] a PUT should insert/update a post
+    - [x] a POST should get the post
+    - [x] a GET should get the post
 - [ ] FOAF verification involves the 3 hosts of the 3 friends A->B->C assuming A B C reside on different hosts.
 - [x] Allow users to accept or reject friend requests
-- [ ] friend requests can be made by POSTing a friend request to http://service/friendrequest
+- [x-1 serv] friend requests can be made by POSTing a friend request to http://service/friendrequest
 - [x] http://service/author/posts (posts that are visible to the currently authenticated user)
-- [ ] http://service/author/{AUTHOR_ID}/posts (all posts made by {AUTHOR_ID} visible to the currently authenticated user)
+- [x] http://service/author/{AUTHOR_ID}/posts (all posts made by {AUTHOR_ID} visible to the currently authenticated user)
