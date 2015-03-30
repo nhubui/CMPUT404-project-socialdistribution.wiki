@@ -59,8 +59,8 @@ Requirements
 - [x] Enforce some authentication
 Consider HTTP Basic Auth
 - [x] implement a restful API for http://service/post/postid
-    - [x] a PUT should insert/update a post
-    - [x] a POST should get the post
+    - [ ] a PUT should insert/update a post
+    - [ ] a POST should get the post
     - [x] a GET should get the post
 - [ ] FOAF verification involves the 3 hosts of the 3 friends A->B->C assuming A B C reside on different hosts.
 - [x] Allow users to accept or reject friend requests
