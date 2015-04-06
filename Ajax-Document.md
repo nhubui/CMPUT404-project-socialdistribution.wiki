@@ -50,3 +50,23 @@ Ajax Queries:
         });
 
 This function calls the comment api to add a comment to a specific post, if the comment addition succeeds, the UI is updated via AJAX.
+
+
+**Post deletion**
+
+    function deletePost(post_id) {
+        bootbox.confirm("You sure you want to delete this post?", function(res){
+            if (res) {
+                $.ajax({
+                    type: remove,
+                    url: "{% url 'post_index' %}",
+                    data: {'post_id': post_id},
+                    success: function(json) {
+                        $('#post-'+post_id).hide();
+                    }
+                });
+            }
+        });
+    }
+
+This function deletes a post via AJAX with the given post_id. If the deletion is successful, the UI is updated to reflect the outcome. This is to prevent choppy reloads.
