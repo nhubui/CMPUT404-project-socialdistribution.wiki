@@ -1,6 +1,6 @@
 Ajax Queries:
 
-**Category updates**
+**Category updates** [post.html](https://github.com/nhubui/CMPUT404-project-socialdistribution/blob/master/post/templates/post.html)
 
     function categoryRequest(post_id, value, method, list) {
         $.ajax({
@@ -22,7 +22,7 @@ Ajax Queries:
    This functions sends a post/delete request to the category api to either add or delete a category for a post.
 
 
-**Comment creation**
+**Comment creation** [post.html](https://github.com/nhubui/CMPUT404-project-socialdistribution/blob/master/post/templates/post.html)
 
     $('.createComment').submit(function (e) {
             $.post('/comment/', $(this).serialize(), function (comment) {
@@ -52,7 +52,7 @@ Ajax Queries:
 This function calls the comment api to add a comment to a specific post, if the comment addition succeeds, the UI is updated via AJAX.
 
 
-**Post deletion**
+**Post deletion** [post.html](https://github.com/nhubui/CMPUT404-project-socialdistribution/blob/master/post/templates/post.html)
 
     function deletePost(post_id) {
         bootbox.confirm("You sure you want to delete this post?", function(res){
@@ -71,7 +71,7 @@ This function calls the comment api to add a comment to a specific post, if the 
 
 This function deletes a post via AJAX with the given post_id. If the deletion is successful, the UI is updated to reflect the outcome. This is to prevent choppy reloads.
 
-**Comment deletion**
+**Comment deletion** [comment.html](https://github.com/nhubui/CMPUT404-project-socialdistribution/blob/master/post/templates/comment.html)
     
     function deleteComment(comment_id) {
         $.ajax({
