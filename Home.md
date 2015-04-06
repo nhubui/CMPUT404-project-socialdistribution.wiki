@@ -10,3 +10,5 @@ Social Distribution Wiki
 [Test Cases](https://github.com/nhubui/CMPUT404-project-socialdistribution/wiki/Test-Case)
 
 [API Document](https://github.com/nhubui/CMPUT404-project-socialdistribution/blob/master/docs/API_Document/API_Document.md)
+
+[Addressing Feedback for Part 3](https://github.com/nhubui/CMPUT404-project-socialdistribution/wiki/Addressing-Feedback-(Part-3))
