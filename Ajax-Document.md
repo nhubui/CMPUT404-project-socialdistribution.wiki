@@ -70,3 +70,19 @@ This function calls the comment api to add a comment to a specific post, if the 
     }
 
 This function deletes a post via AJAX with the given post_id. If the deletion is successful, the UI is updated to reflect the outcome. This is to prevent choppy reloads.
+
+**Deleting Comments**
+    function deleteComment(comment_id) {
+        $.ajax({
+            type: remove,
+            url: "{% url 'comment_index' %}",
+            data: {'comment_id': comment_id},
+            success: function(json) {
+                $('#comment-'+comment_id).hide();
+            }
+        });
+    }
+
+The function takes in a comment_id and whenever it is called, it sends a DELETE request for the comment API. If the deletion is successful, the comment is hidden in the UI to give a sense that the comment has be removed.
+
+ 
