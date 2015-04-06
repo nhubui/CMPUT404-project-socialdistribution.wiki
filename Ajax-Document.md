@@ -22,7 +22,7 @@ Ajax Queries:
    This functions sends a post/delete request to the category api to either add or delete a category for a post.
 
 
-**Comment Posts**
+**Comment creation**
 
     $('.createComment').submit(function (e) {
             $.post('/comment/', $(this).serialize(), function (comment) {
@@ -71,7 +71,7 @@ This function calls the comment api to add a comment to a specific post, if the 
 
 This function deletes a post via AJAX with the given post_id. If the deletion is successful, the UI is updated to reflect the outcome. This is to prevent choppy reloads.
 
-**Deleting Comments**
+**Comment deletion**
     
     function deleteComment(comment_id) {
         $.ajax({
