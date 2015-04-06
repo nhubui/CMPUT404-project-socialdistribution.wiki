@@ -49,4 +49,4 @@ Ajax Queries:
             e.preventDefault();
         });
 
-    This function calls the comment api to add a comment to a specific post, if the comment addition succeeds, the UI is updated via AJAX.
+This function calls the comment api to add a comment to a specific post, if the comment addition succeeds, the UI is updated via AJAX.
