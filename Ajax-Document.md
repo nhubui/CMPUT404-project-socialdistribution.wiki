@@ -1,6 +1,6 @@
 Ajax Queries:
 
-    **Category updates**
+**Category updates**
     
     function categoryRequest(post_id, value, method, list) {
         $.ajax({
@@ -22,7 +22,7 @@ Ajax Queries:
    This functions sends a post/delete request to the category api to either add or delete a category for a post.
 
 
-    **Comment Posts**
+**Comment Posts**
             $('.createComment').submit(function (e) {
             $.post('/comment/', $(this).serialize(), function (comment) {
                 $('#commentList-' + comment.postId).append("<div id=\"comment-" + comment.guid + "\" class=\"commentInfo row\">" +
