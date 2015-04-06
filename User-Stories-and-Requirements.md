@@ -49,7 +49,7 @@ Requirements
 - [x] Implement the webservice as described in the user stories
 - [x] Provide a webservice interface that is restful
 - [x] Provide a web UI interface that is usable
-- [ ] Prove your project by connecting with at least 2 other groups.
+- [X] Prove your project by connecting with at least 2 other groups.
 - [ ] Make a video demo of your blog (desktop-recorder is ok)
 - [ ] Make a presentation about your blog
 - [x] Follow the guidelines in the example-article.json for the URLs and services
@@ -59,9 +59,11 @@ Requirements
 - [x] Enforce some authentication
 Consider HTTP Basic Auth
 - [x] implement a restful API for http://service/post/postid
-    - [ ] a PUT should insert/update a post
-    - [ ] a POST should get the post
-    - [x] a GET should get the post
+    - [X] a PUT should insert/update a post
+    - [X] a POST should insert the post
+    - [x] a GET with a postfixed “postid” should return the post
+    - [x] a GET without a postfixed “postid” should return a list of all “PUBLIC” visibility posts on your node
+    - [x] implement an alias http://service/post/postid for Winter 2015 term projects.
 - [ ] FOAF verification involves the 3 hosts of the 3 friends A->B->C assuming A B C reside on different hosts.
 - [x] Allow users to accept or reject friend requests
 - [x-1 serv] friend requests can be made by POSTing a friend request to http://service/friendrequest
