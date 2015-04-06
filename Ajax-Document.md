@@ -1,6 +1,7 @@
 Ajax Queries:
 
 **Category updates**
+
     
     function categoryRequest(post_id, value, method, list) {
         $.ajax({
