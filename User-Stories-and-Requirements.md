@@ -23,7 +23,7 @@ User Stories
 - [x] **As an author, I want to befriend local authors**
 - [x-1 serv] As an author, I want to befriend remote authors
 - [x] As an author, I want to feel safe about sharing images and posts with my friends – images should not publicly accessible without authentication.
-- [] As an author, I want un-befriend local and remote authors
+- [X] As an author, I want un-befriend local and remote authors
 - [x] **As an author, I want to be able to use my web-browser to manage my profile**
 - [x] As an author, I want to be able to use my web-browser to manage/author my posts
 - [x] **As a server admin, I want to be able add, modify, and remove authors.**
@@ -33,7 +33,7 @@ User Stories
 - [x] **As an author, other authors cannot modify my data**
 - [x] As an author, I want to comment on posts that I can access
 - [x] **As an author, my server will know about my friends**
-- [ ] As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend.
+- [X] As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend.
 - [x] **As an author, I want to know if I have friend requests.**
 - [x] As an author I should be able to browse the public posts of everyone
 - [ ] As an author I should be able to browse the posts of others depending on my status
