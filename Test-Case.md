@@ -1,5 +1,7 @@
-[Author and Friend Request Tests](https://github.com/nhubui/CMPUT404-project-socialdistribution/blob/master/socialdistribution/author/tests.py)<br/>
+[Author Test Case](https://github.com/nhubui/CMPUT404-project-socialdistribution/blob/master/author/tests.py)
 
-[Post Tests](https://github.com/nhubui/CMPUT404-project-socialdistribution/blob/master/socialdistribution/post/tests.py)<br/>
+[Comment Test Case](https://github.com/nhubui/CMPUT404-project-socialdistribution/blob/master/comment/tests.py)
 
-[Image Tests](https://github.com/nhubui/CMPUT404-project-socialdistribution/blob/master/socialdistribution/images/tests.py)<br/>
+[Image Test Case](https://github.com/nhubui/CMPUT404-project-socialdistribution/blob/master/images/tests.py)
+
+[Post Test Case](https://github.com/nhubui/CMPUT404-project-socialdistribution/blob/master/post/tests.py)
