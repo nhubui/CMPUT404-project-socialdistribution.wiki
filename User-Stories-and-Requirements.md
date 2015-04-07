@@ -49,8 +49,8 @@ Requirements
 - [x] Provide a webservice interface that is restful
 - [x] Provide a web UI interface that is usable
 - [X] Prove your project by connecting with at least 2 other groups.
-- [ ] Make a video demo of your blog (desktop-recorder is ok)
-- [ ] Make a presentation about your blog
+- [x] Make a video demo of your blog (desktop-recorder is ok)
+- [x] Make a presentation about your blog
 - [x] Follow the guidelines in the example-article.json for the URLs and services
 - [ ] friend querying via POSTs to http://service/friends/userid
 - [ ] friend2friend querying via GETs to http://service/friends/userid1/userid2
