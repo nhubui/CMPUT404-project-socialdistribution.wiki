@@ -14,3 +14,5 @@ Social Distribution Wiki
 [Addressing Feedback for Part 3](https://github.com/nhubui/CMPUT404-project-socialdistribution/wiki/Addressing-Feedback-(Part-3))
 
 [AJAX Documentation](https://github.com/nhubui/CMPUT404-project-socialdistribution/wiki/Ajax-Document)
+
+[Video Demo](https://github.com/nhubui/CMPUT404-project-socialdistribution/wiki/Video-Demo)
